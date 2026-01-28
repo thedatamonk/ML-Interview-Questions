@@ -1,0 +1,7 @@
+[project]
+name = "ml-interview-questions"
+version = "0.1.0"
+description = "A repo comprising of ML system design interview questions and their solutions. Curated from social media accounts across LinkedIn and X I follow."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
